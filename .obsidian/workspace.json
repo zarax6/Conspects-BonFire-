@@ -1,24 +1,24 @@
 {
   "main": {
-    "id": "37a0db704c2d4ed7",
+    "id": "cd19ef925aa58ac3",
     "type": "split",
     "children": [
       {
-        "id": "eb8aee6ed073d11b",
+        "id": "449a7ea14c7c978d",
         "type": "tabs",
         "children": [
           {
-            "id": "010419b3bc97d3af",
+            "id": "086819d6e625b363",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2/РПМ/Билет 1 Северюхин.md",
+                "file": "2/Комп Сети/Протокол DHCP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Билет 1 Северюхин"
+              "title": "Протокол DHCP"
             }
           }
         ]
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "e5203ae707f81510",
+    "id": "ea59a62ab1c5a333",
     "type": "split",
     "children": [
       {
-        "id": "0e4a5cb124b98914",
+        "id": "4beec0d098b5aadc",
         "type": "tabs",
         "children": [
           {
-            "id": "a4281a35f09b773b",
+            "id": "824979e8c4ee30cd",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +50,7 @@
             }
           },
           {
-            "id": "5cb14a6cc1d91309",
+            "id": "125fd5455872d48b",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +67,7 @@
             }
           },
           {
-            "id": "ead7e16c983ed83f",
+            "id": "34b6b2d9bb8808ca",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -83,23 +83,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
-    "id": "fc4961943db5930f",
+    "id": "16552c2a1b74fa0c",
     "type": "split",
     "children": [
       {
-        "id": "df3e609520634dd5",
+        "id": "c130f2842e5278ac",
         "type": "tabs",
         "children": [
           {
-            "id": "26e286d45152720b",
+            "id": "def24ee5e773cd8a",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2/РПМ/Билет 1 Северюхин.md",
+                "file": "2/C++/ДЗ 2_11.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,12 +113,12 @@
             }
           },
           {
-            "id": "83b2d29aea0db94b",
+            "id": "a0e4e85292bb1f74",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2/РПМ/Билет 1 Северюхин.md",
+                "file": "2/C++/ДЗ 2_11.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -127,7 +127,7 @@
             }
           },
           {
-            "id": "555f8f07edce6ac0",
+            "id": "b43e995e9da16948",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -142,12 +142,12 @@
             }
           },
           {
-            "id": "b2f21562af39836e",
+            "id": "7cf8ac5eaba8021f",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "2/РПМ/Билет 1 Северюхин.md",
+                "file": "2/C++/ДЗ 2_11.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -174,12 +174,46 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "010419b3bc97d3af",
+  "active": "824979e8c4ee30cd",
   "lastOpenFiles": [
-    "Pasted image 20261125153814.png",
-    "Pasted image 20261125152515.png",
-    "Pasted image 20261125145347.png",
+    "2/Тестирование/Задание.md",
+    "2/Комп Сети/Протокол DHCP.md",
+    "images/Pasted image 20261127121551.png",
+    "images/Pasted image 20261127121307.png",
+    "images/Pasted image 20261127121302.png",
+    "images/Pasted image 20261127120501.png",
+    "images/Pasted image 20261127120459.png",
+    "images/Pasted image 20261127114954.png",
+    "2/Тестирование/Тестирование.md",
+    "2/Тестирование/Задание определить.md",
+    "2/ААС/ЭВМ (ДЗ 28.09).md",
+    "2/Тестирование",
+    "2/Без названия.md",
+    "2/ААС/Практика 21.10.md",
+    "2/ДЗ 6.11 3.md",
+    "images/Pasted image 20261125153814.png",
+    "images/Pasted image 20261125152515.png",
+    "images/Pasted image 20261125145347.png",
     "2/РПМ/Билет 1 Северюхин.md",
+    "images/firefox_lYxJw3wVPC.png",
+    "2/БД/Шпора.md",
+    "file:C:/Users/BxnF1re/AppData/Local/Temp/ec0d3c5c-6390-471c-8237-77f1a1b90e7a_workspace-a63b1577-83e9-49d7-8240-215f742ace6b.tar.e7a/download/README.md",
+    "2/БД/Добавление, изменение, удаление атрибута.md",
+    "2/БД/ДЗ Лувр ч.1.md",
+    "2/БД/ДЗ Лувр 2.md",
+    "2/БД/ДЗ 28.10.md",
+    "2/БД/ДЗ 13.10.md",
+    "2/БД/ДЗ 12.11 БД.md",
+    "2/БД/ДЗ 12.11.md",
+    "2/БД/ДЗ 6.11 HAVING.md",
+    "2/БД/ДЗ 6.11 повторение.md",
+    "2/БД/ДЗ 6.11 повтор.md",
+    "2/БД/ДЗ 6.11.md",
+    "2/БД/Без названия.md",
+    "2/БД/База SQL.md",
+    "2/БД/10.09 ДЗ БД.md",
+    "2/БД/08.09 ДЗ БД.md",
+    "2/ОС и среды",
     "2/РПМ"
   ]
 }
