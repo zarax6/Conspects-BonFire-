@@ -1,24 +1,20 @@
 {
   "main": {
-    "id": "8ce2e8c856910575",
+    "id": "302b2368580028bd",
     "type": "split",
     "children": [
       {
-        "id": "fc66c70f521095e3",
+        "id": "51a15ced52aa9df5",
         "type": "tabs",
         "children": [
           {
-            "id": "39379a35a09a3e32",
+            "id": "bc331cd7d2682a66",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2/Тестирование/Тестирование.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Тестирование"
+              "title": "Новая вкладка"
             }
           }
         ]
@@ -27,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "8dbef2948e6b3907",
+    "id": "bb985ea65228f1cb",
     "type": "split",
     "children": [
       {
-        "id": "27e96efd68edc2c0",
+        "id": "93a473193cbbc938",
         "type": "tabs",
         "children": [
           {
-            "id": "888a16e88c156f0e",
+            "id": "c60e8c33fb50fa04",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +46,7 @@
             }
           },
           {
-            "id": "78f4fbe1a259bf8f",
+            "id": "5ea98394e175c1dd",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +63,7 @@
             }
           },
           {
-            "id": "893f65888fa29453",
+            "id": "89632d7f2ed70a87",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -86,20 +82,19 @@
     "width": 300
   },
   "right": {
-    "id": "229bb8746ff48284",
+    "id": "27196dd976765496",
     "type": "split",
     "children": [
       {
-        "id": "dae97cb11133befb",
+        "id": "22d389a52cf5868e",
         "type": "tabs",
         "children": [
           {
-            "id": "291f15340da29330",
+            "id": "e5773af53a98334c",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2/Тестирование/Классификация тестирования.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,12 +108,11 @@
             }
           },
           {
-            "id": "75dd4bdbd91a7f9e",
+            "id": "cdf8ee297302965e",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2/Тестирование/Классификация тестирования.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -127,7 +121,7 @@
             }
           },
           {
-            "id": "14e9fce8f4f8c7c9",
+            "id": "2d1c4193c70247d8",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -142,12 +136,11 @@
             }
           },
           {
-            "id": "c0f4afe06887972b",
+            "id": "b83a3307489bb658",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "2/Тестирование/Классификация тестирования.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -174,54 +167,19 @@
       "bases:Создать новую базу": false
     }
   },
-<<<<<<< Updated upstream
-  "active": "39379a35a09a3e32",
+  "active": "bc331cd7d2682a66",
   "lastOpenFiles": [
-    "2/Тестирование/Классификация тестирования.md",
-    "2/Без названия.md",
-    "2/Тестирование"
-=======
-  "active": "086819d6e625b363",
-  "lastOpenFiles": [
-    "Pasted image 20261204152640.png",
-    "Pasted image 20261204152627.png",
-    "Pasted image 20261204151438.png",
-    "Pasted image 20261204151259.png",
-    "2/Тестирование/Задание.md",
-    "2/Тестирование/4.12.md",
-    "2/Тестирование/Тестирование.md",
-    "2/РПМ/11.13.md",
-    "2/РПМ/Билет 1 Северюхин.md",
-    "2/Комп Сети/Протокол DHCP.md",
-    "images/Pasted image 20261127121551.png",
-    "images/Pasted image 20261127121307.png",
-    "images/Pasted image 20261127121302.png",
-    "images/Pasted image 20261127120501.png",
-    "images/Pasted image 20261127120459.png",
-    "images/Pasted image 20261127114954.png",
-    "2/Тестирование/Задание определить.md",
-    "2/ААС/ЭВМ (ДЗ 28.09).md",
-    "2/Тестирование",
-    "2/Без названия.md",
-    "2/ААС/Практика 21.10.md",
-    "2/ДЗ 6.11 3.md",
-    "images/Pasted image 20261125153814.png",
-    "2/БД/Шпора.md",
-    "file:C:/Users/BxnF1re/AppData/Local/Temp/ec0d3c5c-6390-471c-8237-77f1a1b90e7a_workspace-a63b1577-83e9-49d7-8240-215f742ace6b.tar.e7a/download/README.md",
-    "2/БД/Добавление, изменение, удаление атрибута.md",
-    "2/БД/ДЗ Лувр ч.1.md",
-    "2/БД/ДЗ Лувр 2.md",
-    "2/БД/ДЗ 28.10.md",
-    "2/БД/ДЗ 13.10.md",
-    "2/БД/ДЗ 12.11 БД.md",
-    "2/БД/ДЗ 12.11.md",
-    "2/БД/ДЗ 6.11 HAVING.md",
-    "2/БД/ДЗ 6.11 повторение.md",
-    "2/БД/ДЗ 6.11 повтор.md",
-    "2/БД/ДЗ 6.11.md",
-    "2/БД/Без названия.md",
-    "2/ОС и среды",
-    "2/РПМ"
->>>>>>> Stashed changes
+    "Pasted image 20261214233201.png",
+    "Pasted image 20261215000239.png",
+    "Pasted image 20261215000646.png",
+    "Pasted image 20261215001420.png",
+    "Pasted image 20261214232911.png",
+    "images/Pasted image 20261204152640.png",
+    "images/Pasted image 20261204152627.png",
+    "images/Pasted image 20261204151438.png",
+    "images/Pasted image 20261204151259.png",
+    "Pasted image 20261214233637.png",
+    "Pasted image 20261214234315.png",
+    "Теорвер.md"
   ]
 }
